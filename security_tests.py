@@ -3,8 +3,9 @@ Security Test Suite — Collatz-Based Image Encryption
 =====================================================
 Reproduces all security metrics reported in:
 
-  "Chaos through convergence: modified Collatz-based image encryption
-   with mathematically grounded encryption design"
+  "Deterministic Image Encryption over Z_256 via
+Prime-Modulated Nonlinear Substitution and
+Bidirectional Diffusion"
 
 Tests implemented:
   1.  Entropy (Shannon, 256 bins)
