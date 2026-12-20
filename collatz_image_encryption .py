@@ -3,8 +3,9 @@
 collatz_image_encryption.py
 ===========================
 Reference implementation of the image-encryption scheme described in
-"Chaos through Convergence: modified Collatz-based image encryption with
-mathematically grounded encryption design" (Rasool, Belhaouari, Hamdaoui).
+"Deterministic Image Encryption over Z_256 via
+Prime-Modulated Nonlinear Substitution and
+Bidirectional Diffusion" (Rasool, Belhaouari).
 
 The MANUSCRIPT is the source of truth. This single file contains:
   * the cipher (Eqs 1-3 keystream, 59-prime table, SplitMix64 Fisher-Yates
